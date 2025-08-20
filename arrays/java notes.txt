@@ -1,0 +1,8 @@
+execute java program
+
+
+1) compilation - javac FileName(ClassName.java) e.g: Laptop.java
+2) run-- java ClassName
+
+Datatyps starting with uppercase  = object refernces 
+and lowercase = primitive

@@ -1,0 +1,10 @@
+Employee performance tracker:
+	Employee class
+		name
+		empId
+		ratings[in array]
+			Methods
+				Avg calculations
+				assignGrade
+				display details
+		

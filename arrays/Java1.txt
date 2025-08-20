@@ -1,0 +1,5 @@
+ML:
+
+Two types of Numerical Variable:
+1) Nominal: Which doesnt have any orders like gender Male, femal
+2) Ordinal: Which has a particular order: Nursary, Primary, High School, PU, UG, PG.

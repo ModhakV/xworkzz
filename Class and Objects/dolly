@@ -1,0 +1,28 @@
+<html>
+<head>
+<title> test </title>
+</head>
+<body bg - color = "blue">
+<h1> moving text using marquee tool </h1>
+<marquee direction = "left" behaviour = "slide" scroll amount = "8">
+</marquee>
+<marquee direction = "right" behaviour "alternate" scroll amount = "10">
+<img.src = Face2.jpg>
+</marquee>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/
